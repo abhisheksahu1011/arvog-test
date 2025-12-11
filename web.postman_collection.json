@@ -1,0 +1,204 @@
+{
+	"info": {
+		"_postman_id": "3eb6ee63-937e-4d39-ac29-20511a780edb",
+		"name": "web",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50438621",
+		"_collection_link": "https://sahuabhishek1007-6713706.postman.co/workspace/Abhishek-Sahu's-Workspace~748d1a2d-d364-4438-8ad1-f9cd1a9787e5/collection/50438621-3eb6ee63-937e-4d39-ac29-20511a780edb?action=share&source=collection_link&creator=50438621"
+	},
+	"item": [
+		{
+			"name": "registeradmin",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"data\": {\r\n        \"username\": \"abhishek\",\r\n        \"password\": \"Sahu@123\",\r\n        \"mobile\": 9146577629,\r\n        \"email\": \"sahuabhishek1011@gmail.com\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/admin/registeradmin",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"admin",
+						"registeradmin"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "adminProductList",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"offset\": 0,\r\n    \"limit\": 10,\r\n    \"sortby\": \"desc\",\r\n    \"orderby\": \"id\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/getadProducts/adminProductList",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"getadProducts",
+						"adminProductList"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "addProducts",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": " new ",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "  LSJDNFKJDSNFJQ",
+							"type": "text"
+						},
+						{
+							"key": "brand",
+							"value": " Navi",
+							"type": "text"
+						},
+						{
+							"key": "category",
+							"value": " electronics",
+							"type": "text"
+						},
+						{
+							"key": "price",
+							"value": " 55",
+							"type": "text"
+						},
+						{
+							"key": "quantity",
+							"value": " 1",
+							"type": "text"
+						},
+						{
+							"key": "sku",
+							"value": " 1",
+							"type": "text"
+						},
+						{
+							"key": "images",
+							"value": " (binary)",
+							"type": "text"
+						},
+						{
+							"key": "length",
+							"value": " 2 ",
+							"type": "text"
+						},
+						{
+							"key": "width",
+							"value": " 2",
+							"type": "text"
+						},
+						{
+							"key": "height",
+							"value": " 2",
+							"type": "text"
+						},
+						{
+							"key": "weight",
+							"value": " 20",
+							"type": "text"
+						},
+						{
+							"key": "countryOfOrigin",
+							"value": " in",
+							"type": "text"
+						},
+						{
+							"key": "manufacturer",
+							"value": " i",
+							"type": "text"
+						},
+						{
+							"key": "tags",
+							"value": " i",
+							"type": "text"
+						},
+						{
+							"key": "condition",
+							"value": " new",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/addProducts/addProducts",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"addProducts",
+						"addProducts"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Request",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/admin/getcsv",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"admin",
+						"getcsv"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
